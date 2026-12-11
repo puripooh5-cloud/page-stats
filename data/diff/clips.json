@@ -2046,5 +2046,51 @@
     "url": "https://www.youtube.com/shorts/0VNNbAMiRlM"
    }
   }
+ },
+ {
+  "slug": "0091-ไฮยีนา-vs-หมาป่าแอฟริกา",
+  "vid": 158,
+  "a": "ไฮยีนา",
+  "b": "หมาป่าแอฟริกา",
+  "theme": null,
+  "dur": null,
+  "plan": "2026-12-10",
+  "ids": {
+   "facebook": {
+    "id": "2676294622817628",
+    "url": "https://www.facebook.com/reel/2676294622817628"
+   },
+   "instagram": {
+    "id": "18134051767861122",
+    "url": "https://www.instagram.com/reel/Dgw_yovgy4F/"
+   },
+   "youtube": {
+    "id": "2M_WMhT95mg",
+    "url": "https://www.youtube.com/shorts/2M_WMhT95mg"
+   }
+  }
+ },
+ {
+  "slug": "0090-นกกระจอกเทศ-vs-นกอีมู",
+  "vid": 163,
+  "a": "นกกระจอกเทศ",
+  "b": "นกอีมู",
+  "theme": null,
+  "dur": null,
+  "plan": "2026-12-11",
+  "ids": {
+   "facebook": {
+    "id": "2206627616880224",
+    "url": "https://www.facebook.com/reel/2206627616880224"
+   },
+   "instagram": {
+    "id": "18091296887308477",
+    "url": "https://www.instagram.com/reel/Dgzkl4pR9oc/"
+   },
+   "youtube": {
+    "id": "dkJfbrbug2o",
+    "url": "https://www.youtube.com/shorts/dkJfbrbug2o"
+   }
+  }
  }
 ]
