@@ -2483,5 +2483,28 @@
     "url": "https://www.youtube.com/shorts/B1mXvDJYbU4"
    }
   }
+ },
+ {
+  "slug": "0113-ปลิง-vs-ทาก",
+  "vid": 189,
+  "a": "ปลิง",
+  "b": "ทาก",
+  "theme": null,
+  "dur": null,
+  "plan": "2026-12-29",
+  "ids": {
+   "facebook": {
+    "id": "1490234356640254",
+    "url": "https://www.facebook.com/reel/1490234356640254"
+   },
+   "instagram": {
+    "id": "18118474082258756",
+    "url": "https://www.instagram.com/reel/Dhh648rpLW_/"
+   },
+   "youtube": {
+    "id": "-JCCqJcEKtM",
+    "url": "https://www.youtube.com/shorts/-JCCqJcEKtM"
+   }
+  }
  }
 ]
