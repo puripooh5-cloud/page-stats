@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "updatedAt": "2027-01-02T00:18+07:00",
+ "updatedAt": "2027-01-02T02:37+07:00",
  "channel": {
   "yt_subs": 18,
   "yt_views": 47458,
@@ -8,7 +8,7 @@
   "fb_followers": 3
  },
  "totals": {
-  "yt_views": 47473,
+  "yt_views": 47583,
   "ig_views": 2777,
   "fb_plays": 102,
   "tt_views": 15408
@@ -4524,7 +4524,7 @@
    "cat": "ห้องน้ำ",
    "dur": 19.0,
    "yt_url": "https://www.youtube.com/shorts/j3uoYCKYgR4",
-   "yt_views": 977,
+   "yt_views": 975,
    "yt_likes": 5,
    "yt_comments": 0,
    "yt_eng_pct": null,
@@ -4560,7 +4560,7 @@
    "cat": "ห้องครัว",
    "dur": 20.0,
    "yt_url": "https://www.youtube.com/shorts/nLXgznyLm1U",
-   "yt_views": 17,
+   "yt_views": 129,
    "yt_likes": 1,
    "yt_comments": 0,
    "yt_eng_pct": null,
